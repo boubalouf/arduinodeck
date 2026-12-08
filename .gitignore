@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dist-electron/
+release/
+logs/
+*.local
+.DS_Store
+Thumbs.db
+.env
+native/macos/bin/
+__pycache__/
+*.pyc
