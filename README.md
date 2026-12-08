@@ -17,6 +17,7 @@ Chaque bouton envoie une touche **F13 → F24**. ArduinoDeck écoute ces touches
 | Application décompressée (test) | `release/win-unpacked/ArduinoDeck.exe` |
 | Code source complet (version Electron) | racine du projet |
 | Ancienne version Python/PyQt5 (archive) | `legacy/python/` |
+| Notes et description de la release 2.0.0 | [`docs/RELEASE-2.0.0.md`](docs/RELEASE-2.0.0.md) |
 | Tests automatisés | `tests/` (`npm test`) |
 | Choix techniques détaillés | [`docs/TECHNICAL-DECISIONS.md`](docs/TECHNICAL-DECISIONS.md) |
 
